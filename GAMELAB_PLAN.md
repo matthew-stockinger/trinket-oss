@@ -18,7 +18,7 @@ Add a client-side `gamelab` trinket type modeled on the **glowscript** type: a c
 ### Step 0: compatibility spike (before writing code)
 - [x] Export 3–5 real student projects from code.org.
 - [x] 10.14.2026 Paste each into an HTML trinket that loads code.org's p5 fork `@code-dot-org/p5@0.5.4-cdo.10` and `@code-dot-org/p5.play@1.3.21-cdo` from jsdelivr, plus the exported `gamelab-api.js`.
-- [ ] Note any API gaps, such as `World.*`, `randomNumber`, `createEdgeSprites`, or `playSound` against our asset URLs.
+- [x] Note any API gaps, such as `World.*`, `randomNumber`, `createEdgeSprites`, or `playSound` against our asset URLs.
 
 ### Step 1: register the type (follow every glowscript touchpoint)
 - `config/constants.js`: add `'gamelab'` to the language list.

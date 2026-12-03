@@ -41,13 +41,15 @@ A log of setup steps I took to get Trinket deployed for my classroom.
 
 ## TODO
 
+- I terminated the MongoDB Atlas Cluster0 on 12.3.2026 because it was charging my $7.20 a month.  The backup snapshot of the DB is in the db-backup folder.  Need to create a new free-tier cluster to get site up and running again.
+- get tests working.
+- Watch production build output for other errors and deprecation notices.
 - Add code.org game lab trinkets.  See existing .md plan.
 - Add animation library?
 
 ## Maintenance TODO
 
 - upgrade to aws-sdk v3. One thing I noticed but didn't touch: aws-sdk v2 is end-of-support (it prints a deprecation warning on load). Not urgent, and migrating to v3 would touch all 8 call sites — but worth knowing it's on the clock.
-- Watch production build output for other errors and deprecation notices.
 
 ## Shelved TODO
 
